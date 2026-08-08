@@ -82,10 +82,11 @@ public class MainActivity extends AppCompatActivity {
         btnExit.setOnClickListener(v ->
                 finish());
 
-        Toast.makeText(this,"onCreate",Toast.LENGTH_SHORT).show();
+        Toast.makeText(this, "onCreate", Toast.LENGTH_SHORT).show();
         tvState.setText("Current State: onCreate");
     }
     @Override
+    // Activity Lifecycle Methods
     protected void onStart() {
         super.onStart();
         Toast.makeText(this, "onStart", Toast.LENGTH_SHORT).show();
