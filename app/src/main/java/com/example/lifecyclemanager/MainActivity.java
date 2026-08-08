@@ -35,6 +35,7 @@ public class MainActivity extends AppCompatActivity {
         btnExit = findViewById(R.id.btnExit);
 
         mainLayout = findViewById(R.id.mainLayout);
+        // SharedPreferences for saving user data 
         preferences = getSharedPreferences("LifeCycleData", MODE_PRIVATE);
         String savedName = preferences.getString("name", "");
         tvSaved.setText("Saved Text: " + savedName);
